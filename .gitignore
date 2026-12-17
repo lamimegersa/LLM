@@ -1,0 +1,14 @@
+# Large datasets & trained weights (keep repo lightweight)
+data/
+checkpoints/
+*.bin
+*.pt
+*.pkl
+*.txt
+
+# Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
